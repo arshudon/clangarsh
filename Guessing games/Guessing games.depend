@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1796392922 source:c:\users\arsh\desktop\cprograms\guessing games\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+

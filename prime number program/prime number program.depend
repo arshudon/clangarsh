@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1797348468 source:c:\users\arsh\desktop\cprograms\prime number program\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+
